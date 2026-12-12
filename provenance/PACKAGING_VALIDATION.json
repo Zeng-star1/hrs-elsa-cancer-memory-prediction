@@ -1,0 +1,58 @@
+{
+  "status": "V5_DISPLAY_CORRECTION_COMPLETE",
+  "date": "2026-10-25",
+  "scalar_metric_CI_labels_checked": 8,
+  "existing_CI_bootstrap_B": 2000,
+  "CI_scope": "conditional_on_fixed_HRS_models",
+  "curve_confidence_bands_estimated": false,
+  "model_refit": false,
+  "predictions_regenerated": false,
+  "new_interval_calculation": false,
+  "reference_aggregate_files_unchanged": 43,
+  "tables_matching_previous_reference": 20,
+  "synthetic_checks_passed": 9,
+  "figures": [
+    {
+      "figure": "Figure1_Cohort_observation",
+      "editorially_changed": false,
+      "numeric_results_changed": false,
+      "visual_review": "COMPLETED"
+    },
+    {
+      "figure": "Figure2_External_calibration",
+      "editorially_changed": false,
+      "numeric_results_changed": false,
+      "visual_review": "COMPLETED"
+    },
+    {
+      "figure": "Figure3_External_incremental_value",
+      "editorially_changed": false,
+      "numeric_results_changed": false,
+      "visual_review": "COMPLETED"
+    },
+    {
+      "figure": "FigureS1_Decision_curves",
+      "editorially_changed": false,
+      "numeric_results_changed": false,
+      "visual_review": "COMPLETED"
+    },
+    {
+      "figure": "FigureS2_Missing_data_sensitivity",
+      "editorially_changed": false,
+      "numeric_results_changed": false,
+      "visual_review": "COMPLETED"
+    },
+    {
+      "figure": "FigureS3_External_ROC_PR",
+      "editorially_changed": true,
+      "numeric_results_changed": false,
+      "visual_review": "COMPLETED"
+    }
+  ],
+  "previous_code_archives_unchanged": true,
+  "fresh_environment_install_performed": false,
+  "full_production_replay_performed": false,
+  "scientific_conclusion": "BINARY_CROSS_COHORT_STATUS=NOT_REPLICATED",
+  "course_materials": "inspected privately for style; no course source/assets redistributed",
+  "skill_influence": "academic-plotting: quantitative plotting, consistent encodings, vector export and separate non-overlapping keys"
+}

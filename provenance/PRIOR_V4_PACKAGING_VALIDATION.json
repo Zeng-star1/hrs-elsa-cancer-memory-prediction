@@ -1,0 +1,145 @@
+{
+  "packaged_date": "2026-10-25",
+  "status": "READY_FOR_TEACHER_CODE_REVIEW",
+  "source_records_verified": 30,
+  "synthetic_checks_passed": [
+    "all_nine_scientific_modules_import_from_package",
+    "absolute_OLS_source_bindings_do_not_require_same_drive",
+    "eligibility_nonmissing_including_zero",
+    "integer_endpoint_identity_full_range",
+    "adapter_matches_statsmodels_missing",
+    "adapter_matches_statsmodels_invalid_categories",
+    "paired_optimism_estimator_matches_20_draws",
+    "rank_deficiency_stops",
+    "imputation_depends_only_on_training"
+  ],
+  "raw_reconstruction": [
+    {
+      "cohort": "HRS",
+      "eligible_N": 1349,
+      "observed_N": 961,
+      "event_N": 335,
+      "fixed_threshold": -1.59915,
+      "M0_complete_case_N": 959,
+      "M1_complete_case_N": 959,
+      "missing": {
+        "age_at_L": 0,
+        "sex": 0,
+        "harmonized_education": 0,
+        "memory_at_L": 0,
+        "self_rated_health_fair_or_worse": 2,
+        "mobility_any_difficulty": 0,
+        "CESD": 0,
+        "multimorbidity_count": 0,
+        "nearest_pre_cancer_memory": 0,
+        "pre_cancer_memory_slope": 0
+      },
+      "all_delta_integer": true,
+      "threshold_label_mismatch_N": 0,
+      "predictor_order": [
+        "age_at_L",
+        "sex",
+        "harmonized_education",
+        "memory_at_L",
+        "self_rated_health_fair_or_worse",
+        "mobility_any_difficulty",
+        "CESD",
+        "multimorbidity_count",
+        "nearest_pre_cancer_memory",
+        "pre_cancer_memory_slope"
+      ],
+      "participant_output": false
+    },
+    {
+      "cohort": "ELSA",
+      "eligible_N": 643,
+      "observed_N": 445,
+      "event_N": 161,
+      "fixed_threshold": -1.61384,
+      "M0_complete_case_N": 412,
+      "M1_complete_case_N": 412,
+      "missing": {
+        "age_at_L": 0,
+        "sex": 0,
+        "harmonized_education": 33,
+        "memory_at_L": 0,
+        "self_rated_health_fair_or_worse": 0,
+        "mobility_any_difficulty": 0,
+        "CESD": 0,
+        "multimorbidity_count": 0,
+        "nearest_pre_cancer_memory": 0,
+        "pre_cancer_memory_slope": 0
+      },
+      "all_delta_integer": true,
+      "threshold_label_mismatch_N": 0,
+      "predictor_order": [
+        "age_at_L",
+        "sex",
+        "harmonized_education",
+        "memory_at_L",
+        "self_rated_health_fair_or_worse",
+        "mobility_any_difficulty",
+        "CESD",
+        "multimorbidity_count",
+        "nearest_pre_cancer_memory",
+        "pre_cancer_memory_slope"
+      ],
+      "participant_output": false
+    }
+  ],
+  "raw_input_hashes_verified": 26,
+  "reference_tables_matching": 20,
+  "figures": [
+    {
+      "figure": "Figure1_Cohort_observation.png",
+      "png_byte_identical_to_V4": true
+    },
+    {
+      "figure": "Figure2_External_calibration.png",
+      "png_byte_identical_to_V4": true
+    },
+    {
+      "figure": "Figure3_External_incremental_value.png",
+      "png_byte_identical_to_V4": true
+    },
+    {
+      "figure": "FigureS1_Decision_curves.png",
+      "png_byte_identical_to_V4": true
+    },
+    {
+      "figure": "FigureS2_Missing_data_sensitivity.png",
+      "png_byte_identical_to_V4": true
+    },
+    {
+      "figure": "FigureS3_External_ROC_PR.png",
+      "png_byte_identical_to_V4": true
+    }
+  ],
+  "protected_source_files_unchanged": 36,
+  "frozen_delivery_manifest_audit": [
+    {
+      "directory": "CORRECTIVE_REANALYSIS_20261012",
+      "unchanged_items": 2094,
+      "missing_paths": [],
+      "changed_items": [],
+      "all_original_paths_intact": true
+    },
+    {
+      "directory": "MAJOR_REVISION_V4_20261013",
+      "unchanged_items": 123,
+      "missing_paths": [
+        "DISPLAY_REVIEW_BOOK.docx"
+      ],
+      "changed_items": [],
+      "all_original_paths_intact": false
+    }
+  ],
+  "production_models_refitted_during_packaging": false,
+  "fresh_environment_install_performed": false,
+  "portable_full_production_replay_performed": false,
+  "scope": "Current environment; new output directories; synthetic, raw reconstruction and aggregate figure replay. Not full relocated production training certification.",
+  "original_analysis": "Completed corrective analysis predates packaging; scientific recipe retained.",
+  "public_upload_performed": false,
+  "license_assigned": false,
+  "independent_review": "Bounded code review; see INDEPENDENT_REVIEW.md; not statistical coverage or clinical validity certification."
+}

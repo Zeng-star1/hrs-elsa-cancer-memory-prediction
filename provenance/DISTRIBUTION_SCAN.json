@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "strategy": "explicit directory/file allowlists plus extension, workstation literal and credential-pattern scans",
+  "licensed_records_included": false,
+  "fitted_states_included": false,
+  "local_configs_included": false,
+  "runtime_outputs_included": false,
+  "teacher_reference_aggregates_included": true,
+  "github_reference_aggregates_included": false,
+  "limitation": "Pattern and allowlist checks are not a legal determination of data/code redistribution rights."
+}

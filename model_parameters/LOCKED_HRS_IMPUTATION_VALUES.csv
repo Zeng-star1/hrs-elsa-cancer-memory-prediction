@@ -1,0 +1,11 @@
+predictor,rule,value
+age_at_L,HRS training median,74.0
+memory_at_L,HRS training median,9.0
+CESD,HRS training median,1.0
+multimorbidity_count,HRS training median,2.0
+nearest_pre_cancer_memory,HRS training median,10.0
+pre_cancer_memory_slope,HRS training median,-0.010199393549572729
+sex,HRS training mode,0.0
+self_rated_health_fair_or_worse,HRS training mode,0.0
+mobility_any_difficulty,HRS training mode,1.0
+harmonized_education,HRS training mode (ref=1),2.0

@@ -1,0 +1,9 @@
+panel,model_family,model_layer,metric,point_estimate,ci_lower,ci_upper,display_label,bootstrap_B,interval_scope,new_interval_computation
+A,ElasticNetLogistic,M0-P,AUROC,0.6997309946636339,0.6487176701708328,0.7508189522193328,M0   0.700 (0.649–0.751),2000,conditional_on_fixed_HRS_models,False
+A,ElasticNetLogistic,M1-P,AUROC,0.6999606333654099,0.6493388039304623,0.749008689027599,M1   0.700 (0.649–0.749),2000,conditional_on_fixed_HRS_models,False
+C,ElasticNetLogistic,M0-P,AUPRC,0.5989846092950781,0.5220283130193201,0.6713573371878249,M0   0.599 (0.522–0.671),2000,conditional_on_fixed_HRS_models,False
+C,ElasticNetLogistic,M1-P,AUPRC,0.5587162965865131,0.4821720749036597,0.6459945921486053,M1   0.559 (0.482–0.646),2000,conditional_on_fixed_HRS_models,False
+B,XGBoostClassifier,M0-P,AUROC,0.7014806228676407,0.6474309400343354,0.7531215955502791,M0   0.701 (0.647–0.753),2000,conditional_on_fixed_HRS_models,False
+B,XGBoostClassifier,M1-P,AUROC,0.6938806753564868,0.6415857277322886,0.7466638923366316,M1   0.694 (0.642–0.747),2000,conditional_on_fixed_HRS_models,False
+D,XGBoostClassifier,M0-P,AUPRC,0.600712539702332,0.5223786396187882,0.6774766527749073,M0   0.601 (0.522–0.677),2000,conditional_on_fixed_HRS_models,False
+D,XGBoostClassifier,M1-P,AUPRC,0.5673496335527581,0.4904354623835902,0.6520127847651023,M1   0.567 (0.490–0.652),2000,conditional_on_fixed_HRS_models,False

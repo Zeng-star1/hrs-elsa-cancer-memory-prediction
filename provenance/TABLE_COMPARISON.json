@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "check": "20_tables_match_reference",
+      "pass": true
+    },
+    {
+      "check": "integer_endpoint_identity",
+      "pass": true
+    },
+    {
+      "check": "all_nine_external_intervals_include_zero",
+      "pass": true
+    }
+  ],
+  "tables": [
+    {
+      "table": "Table1_Cohort_characteristics.csv",
+      "rows": 12,
+      "match": true
+    },
+    {
+      "table": "Table2_External_continuous.csv",
+      "rows": 9,
+      "match": true
+    },
+    {
+      "table": "Table3_Binary_increment.csv",
+      "rows": 12,
+      "match": true
+    },
+    {
+      "table": "TableS10_External_binary.csv",
+      "rows": 40,
+      "match": true
+    },
+    {
+      "table": "TableS11_Internal_binary.csv",
+      "rows": 40,
+      "match": true
+    },
+    {
+      "table": "TableS12_Temporal_information.csv",
+      "rows": 20,
+      "match": true
+    },
+    {
+      "table": "TableS13_Missingness_performance.csv",
+      "rows": 90,
+      "match": true
+    },
+    {
+      "table": "TableS14_Missingness_increment.csv",
+      "rows": 27,
+      "match": true
+    },
+    {
+      "table": "TableS15_Internal_performance.csv",
+      "rows": 30,
+      "match": true
+    },
+    {
+      "table": "TableS16_Internal_all_increments.csv",
+      "rows": 15,
+      "match": true
+    },
+    {
+      "table": "TableS1_Internal_increment.csv",
+      "rows": 9,
+      "match": true
+    },
+    {
+      "table": "TableS2_External_performance.csv",
+      "rows": 30,
+      "match": true
+    },
+    {
+      "table": "TableS3_Calibration_bins.csv",
+      "rows": 60,
+      "match": true
+    },
+    {
+      "table": "TableS4_Missingness.csv",
+      "rows": 10,
+      "match": true
+    },
+    {
+      "table": "TableS5_Observation_weights.csv",
+      "rows": 6,
+      "match": true
+    },
+    {
+      "table": "TableS5a_ESS_display.csv",
+      "rows": 6,
+      "match": true
+    },
+    {
+      "table": "TableS6_DCA_source.csv",
+      "rows": 108,
+      "match": true
+    },
+    {
+      "table": "TableS7_Threshold_equivalence.csv",
+      "rows": 2,
+      "match": true
+    },
+    {
+      "table": "TableS8_Weighted_sensitivity.csv",
+      "rows": 162,
+      "match": true
+    },
+    {
+      "table": "TableS9_Cohort_flow.csv",
+      "rows": 16,
+      "match": true
+    }
+  ],
+  "comparison": "all table values, not binary PDF/PNG identity; numerical tolerances 1e-9/1e-10"
+}

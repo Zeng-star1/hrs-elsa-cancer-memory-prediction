@@ -1,0 +1,20 @@
+# Licensed data, all locally generated outputs and private configuration
+/licensed_data/
+/data/
+/outputs/
+/config.local.json
+.venv/
+__pycache__/
+*.pyc
+*.joblib
+*.pkl
+*.pickle
+*.dta
+*.sav
+*.sas7bdat
+*.rds
+*.RData
+.env
+*.zip
+*.log
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checks": [
+    "all_nine_scientific_modules_import_from_package",
+    "absolute_OLS_source_bindings_do_not_require_same_drive",
+    "eligibility_nonmissing_including_zero",
+    "integer_endpoint_identity_full_range",
+    "adapter_matches_statsmodels_missing",
+    "adapter_matches_statsmodels_invalid_categories",
+    "paired_optimism_estimator_matches_20_draws",
+    "rank_deficiency_stops",
+    "imputation_depends_only_on_training"
+  ],
+  "raw_data_access": false,
+  "production_analysis_recomputed": false,
+  "coverage_certification": false
+}
